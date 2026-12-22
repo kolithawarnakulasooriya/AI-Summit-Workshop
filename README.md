@@ -21,3 +21,7 @@ A planned browser-only weather app using OpenWeather's free APIs. Users can sear
 ## API and History scope
 
 The plan uses the [Current Weather API](https://openweathermap.org/api/current) and [Geocoding API](https://openweathermap.org/api/geocoding-api), which OpenWeather lists in its [free-for-everyone offering](https://openweathermap.org/price). History is locally saved observations from successful lookups. Arbitrary past-date weather retrieval is outside this scope because the general free offering does not include the [Weather History API](https://openweathermap.org/api/history).
+
+### Certification
+
+<img src="SS.png" width="400px"/>
